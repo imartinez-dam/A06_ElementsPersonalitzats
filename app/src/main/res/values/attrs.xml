@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <declare-styleable name="DniValidator">
+        <attr name="ErrorColor" format="color"/>
+        <attr name="SuccessColor" format="color"/>
+        <attr name="textError" format="string"/>
+    </declare-styleable>
+</resources>
