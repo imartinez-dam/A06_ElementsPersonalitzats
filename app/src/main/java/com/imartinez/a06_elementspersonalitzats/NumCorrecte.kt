@@ -41,14 +41,14 @@ class NumCorrecte : AppCompatEditText {
                         etNumCorrecte.backgroundTintList = ColorStateList.valueOf(
                             ContextCompat.getColor(
                                 context,
-                                R.color.red
+                                R.color.purple
                             )
                         )
                     } else {
                         etNumCorrecte.backgroundTintList = ColorStateList.valueOf(
                             ContextCompat.getColor(
                                 context,
-                                R.color.green
+                                R.color.yellow
                             )
                         )
                     }

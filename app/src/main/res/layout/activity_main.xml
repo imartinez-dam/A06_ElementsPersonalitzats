@@ -6,19 +6,31 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:orientation="vertical">
 
+    <TextView
+        android:id="@+id/numTitol"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Número que no acabi en 0: "/>
+
     <com.imartinez.a06_elementspersonalitzats.NumCorrecte
         android:id="@+id/numCorrecte"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:hint="Introdueix un número"
-        />
+        android:hint="Introdueix un número"/>
+
+    <TextView
+        android:id="@+id/dniTitol"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="DNI: " />
 
     <com.imartinez.a06_elementspersonalitzats.DniValidator
         android:id="@+id/dniValidator"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        app:ErrorColor="@color/red"
-        app:SuccessColor="@color/green"
-        app:textError="DNI incorrecte" />
+        app:ErrorColor="@color/purple"
+        app:SuccessColor="@color/yellow"
+        app:textError="DNI incorrecte"
+        app:textSuccess="DNI correcte"/>
 
 </LinearLayout>

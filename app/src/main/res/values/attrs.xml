@@ -4,5 +4,6 @@
         <attr name="ErrorColor" format="color"/>
         <attr name="SuccessColor" format="color"/>
         <attr name="textError" format="string"/>
+        <attr name="textSuccess" format="string"/>
     </declare-styleable>
 </resources>

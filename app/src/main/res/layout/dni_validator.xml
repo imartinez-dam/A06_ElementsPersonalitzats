@@ -14,7 +14,15 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_below="@id/etDni"
-        android:textColor="@color/red"
+        android:textColor="@color/purple"
+        android:visibility="invisible" />
+
+    <TextView
+        android:id="@+id/tvSuccessText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/etDni"
+        android:textColor="@color/orange"
         android:visibility="invisible" />
 
 </RelativeLayout>
